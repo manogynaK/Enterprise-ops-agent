@@ -1,0 +1,30 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Secrets — NEVER commit these
+.env
+credentials.json
+token.json
+
+# WhatsApp auth sessions — contains your login
+interfaces/whatsapp/auth/
+interfaces/whatsapp/node_modules/
+
+# Agent workspace files (personal data)
+~/agent-workspace/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
