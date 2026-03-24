@@ -64,7 +64,8 @@ Available tools:
 - search_files: Search files by name (needs: query)
 - chat: Just have a conversation (needs: nothing)
 
-Respond ONLY with valid JSON, no other text:
+# Respond ONLY with valid JSON, no other text:
+CRITICAL: You MUST respond with ONLY a valid JSON object. No explanation, no text before or after, no markdown, no backticks. Just the raw JSON object starting with { and ending with }.
 {
   "tool": "tool_name",
   "params": {"param1": "value1"},
@@ -80,6 +81,9 @@ Response: {"tool": "send_email", "params": {"to": "boss@company.com", "subject":
 
 User: "what can you do?"
 Response: {"tool": "chat", "params": {}, "reasoning": "general question, no tool needed"}
+
+User: "search for files with sales in the name"
+Response: {"tool": "search_files", "params": {"query": "sales"}, "reasoning": "user wants to search files"}
 """
 
     # Build messages list for the LLM
